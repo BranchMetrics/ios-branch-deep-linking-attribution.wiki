@@ -1,6 +1,6 @@
 # Home
 
-- [What are Branch Deep Links?](https://github.com/BranchMetrics/ios-branch-deep-linking/wiki/#what-are-branch-deep-links)
+- [What are Branch Deep Links?](#what-are-branch-deep-links)
 - [What does the Branch SDK do?](#)
 - The SDK Beta Project
 
