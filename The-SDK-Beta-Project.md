@@ -28,6 +28,8 @@ end
 
 Please send us your crashes, bugs, and gripes.  The beta project is all about feedback.
 
+### Issue Reporting
+
 Add your issue (and gripes!) [here, at Github](https://github.com/BranchMetrics/ios-branch-deep-linking/issues), and mention that your issue is with the beta version of the SDK.
 
 Let's get better code, faster!<br>
