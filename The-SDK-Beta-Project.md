@@ -1,12 +1,12 @@
-### We are starting an SDK beta test program at Branch
+## We are starting an SDK beta test program at Branch
 
-We would love to get new features to developers quicker but we can't disrupt the majority of Branch developers that depend on the Branch SDK to simply work.
+We would love to get new features to developers quicker but we can't disrupt the majority of Branch developers that depend on the Branch SDK to just simply work.
 
-New features and fixes inevitably break things.  The Beta project is for developers who want features and fixes quicker, are aware that some things may break, and are generous enough with their time to do the extra testing and problem reporting needed to make a beta program work.  
+New features and fixes inevitably break things.  The Beta project is for developers who want features and fixes quicker, are aware that some things may break, and are generous enough with their time to do the extra testing and problem reporting needed to make a beta program successful.  
 
 If you use Branch and want to make it better, if you have features you're dying to see implemented, please join the Branch SDK beta program.
 
-#### Getting the Branch Beta SDK
+### Getting the Branch Beta SDK
 
 To use the Branch beta SDK, simply checkout the Github BranchMetrics/ios-branch-deep-linking 'beta' branch:
 
@@ -24,9 +24,11 @@ target "TestBed-Swift" do
 end
 ```
 
-We want to move faster and better.  We can do it, with your help.
+#### We want to move faster and better.  We can do it, with your help.
 
-Please send us your crashes, bugs, and gripes.  The beta project is all about feedback.  
+Please send us your crashes, bugs, and gripes.  The beta project is all about feedback.
+
+Add your issue (and gripes!) [here, at Github](https://github.com/BranchMetrics/ios-branch-deep-linking/issues), and mention that your issue is with the beta version of the SDK.
 
 Let's get better code, faster!<br>
 Edward Smith<br>
