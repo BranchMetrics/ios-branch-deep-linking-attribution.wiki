@@ -2,9 +2,9 @@
 
 We would love to get new features to developers quicker but we can't disrupt the majority of Branch developers that depend on the Branch SDK to simply work.
 
-New features and fixes inevitably break things.  The Beta project is for developers who want features and fixes quicker, are aware that some things may break, and are generous enough with their time to do the extra testing and problem reporting.  
+New features and fixes inevitably break things.  The Beta project is for developers who want features and fixes quicker, are aware that some things may break, and are generous enough with their time to do the extra testing and problem reporting needed to make a beta program work.  
 
-If you use Branch and want to make it better, if you have features you're dying to see implemented, please seriously consider joining the Branch SDK beta program.
+If you use Branch and want to make it better, if you have features you're dying to see implemented, please join the Branch SDK beta program.
 
 #### Getting the Branch Beta SDK
 
