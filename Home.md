@@ -15,3 +15,7 @@ Branch links helps mobile apps grow with smart deep links, links that power refe
 Branch links retain full attribution and analytics through a link's pipeline.
  
 Learn more at [Branch.io](https://branch.io/)
+
+## What Does the Branch SDK Do?
+
+Documentation in progress...
