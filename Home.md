@@ -18,4 +18,4 @@ Learn more about how to use deferred deep links at [Branch.io](https://branch.io
 
 ## What Does the Branch SDK Do?
 
-Documentation in progress...
+(in progress...)
