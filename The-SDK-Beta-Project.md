@@ -28,7 +28,7 @@ We want to move faster and better.  We can do it, with your help.
 
 Please send us your crashes, bugs, and gripes.  The beta project is all about feedback.  
 
-Let's get better code out faster!
+Let's get better code, faster!<br>
 Edward Smith<br>
 Branch Metrics<br>
 [E-B-Smith](https://github.com/E-B-Smith)
