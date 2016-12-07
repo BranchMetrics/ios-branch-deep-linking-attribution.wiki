@@ -1,6 +1,6 @@
 ## We are starting an SDK beta test program at Branch!
 
-We would love to get new features to developers quicker but we can't disrupt the majority of Branch developers that depend on the Branch SDK to just simply work.
+We would love to get new features to developers quicker, but we can't disrupt the majority of Branch developers that depend on the Branch SDK to just simply work.
 
 New features and fixes inevitably break things.  The Beta project is for developers who want features and fixes quicker, are aware that some things may break, and are generous enough with their time to do the extra testing and problem reporting needed to make a beta program successful.  
 
