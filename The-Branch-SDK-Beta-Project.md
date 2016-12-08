@@ -1,3 +1,5 @@
+## (Sign up here)[https://docs.google.com/a/branch.io/forms/d/1fbXVFG11i-sQkd9pzHUu-U3B2qCBuwA64pVnsTQwQMo]
+
 ## We are starting an SDK beta test program at Branch!
 
 We would love to get new features to developers quicker, but we can't disrupt the majority of Branch developers that depend on the Branch SDK to just simply work.
@@ -38,3 +40,5 @@ Let's get better code, faster!<br>
 Edward Smith<br>
 Branch Metrics<br>
 [E-B-Smith](https://github.com/E-B-Smith)
+
+## (Sign up!)[https://docs.google.com/a/branch.io/forms/d/1fbXVFG11i-sQkd9pzHUu-U3B2qCBuwA64pVnsTQwQMo]
