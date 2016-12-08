@@ -6,6 +6,8 @@ New features and fixes inevitably break things.  The Beta project is for develop
 
 If you use Branch and want to make it better, if you have features you're dying to see implemented, please join the Branch SDK beta program.
 
+We are starting with the iOS SDK and will include the Android SDK in the program soon.
+
 ### Getting the Branch Beta SDK
 
 To use the Branch beta SDK, simply checkout the Github BranchMetrics/ios-branch-deep-linking 'beta' branch:
