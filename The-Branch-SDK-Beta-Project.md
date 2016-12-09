@@ -1,6 +1,6 @@
 ## [Sign up!](https://docs.google.com/a/branch.io/forms/d/1fbXVFG11i-sQkd9pzHUu-U3B2qCBuwA64pVnsTQwQMo)
 
-Get special attention and receive swag when you sign up for the beta program.
+Get priority updates and receive swag when you sign up and participate in the beta program!
 
 ## We are starting an SDK beta test program at Branch
 
