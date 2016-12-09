@@ -17,8 +17,11 @@ We are starting with the iOS SDK and will include the Android SDK in the program
 To use the Branch beta SDK, simply checkout the Github BranchMetrics/ios-branch-deep-linking 'beta' branch:
 
 ```
+# If you don't already have the Branch SDK, clone it first:
 git clone ssh://git@github.com/BranchMetrics/ios-branch-deep-linking.git
 cd ios-branch-deep-linking
+
+# Switch to the 'beta' git branch:
 git checkout beta
 ```
 
