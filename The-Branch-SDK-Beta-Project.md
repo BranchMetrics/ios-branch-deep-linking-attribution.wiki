@@ -33,6 +33,9 @@ target "TestBed-Swift" do
 end
 ```
 
+It's your choice to which SDK you use.  You can switch between the `beta` branch and the production `master` at any time.
+
+
 ### We want to move faster and better.  We can do it, with your help.
 
 Please send us your crashes, bugs, and gripes.  The beta project is all about feedback.
