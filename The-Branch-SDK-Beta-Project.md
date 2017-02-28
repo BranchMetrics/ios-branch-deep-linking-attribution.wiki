@@ -33,6 +33,13 @@ target "TestBed-Swift" do
 end
 ```
 
+For Carthage, update your Cartfile so that your Branch SDK line looks like:
+```
+# Carthage: Get the latest Branch Beta SDK.
+github "BranchMetrics/ios-branch-deep-linking" "beta"
+```
+
+
 ### It's Your Choice
 
 It's your choice to which SDK you use.  You can switch between the `beta` branch and the production `master` at any time.
