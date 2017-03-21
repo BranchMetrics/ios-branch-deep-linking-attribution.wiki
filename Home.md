@@ -2,7 +2,7 @@
 - [What does the Branch SDK do?](#what-does-the-branch-sdk-do)
 - [Branch Metrics iOS SDK Reference at Github](https://github.com/BranchMetrics/ios-branch-deep-linking/blob/master/README.md)
 - [Branch Metrics iOS Reference at Branch](https://dev.branch.io/getting-started/sdk-integration-guide/guide/ios/)
-- [The SDK Beta Project](https://github.com/BranchMetrics/ios-branch-deep-linking/wiki/The-SDK-Beta-Project)
+- [The SDK Beta Project](https://github.com/BranchMetrics/ios-branch-deep-linking/wiki/The-Branch-SDK-Beta-Project)
 
 ## What are Branch Deep Links?
 
