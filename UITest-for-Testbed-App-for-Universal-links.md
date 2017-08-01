@@ -1,1 +1,1 @@
-[https://bnc.lt/ZPOc/Y6aKU0rzcy](Universal Link TestBed Obj-c)
+[Universal Link TestBed Obj-c](https://bnc.lt/ZPOc/Y6aKU0rzcy)
