@@ -1,1 +1,1 @@
-UITest link for [Universal Link TestBed Obj-c](https://bnctestbed.app.link/60ZCmObC4E)
+UITest link for [Universal Link TestBed Obj-c](https://bnctestbed.app.link/I5HdeCiZ4E)
